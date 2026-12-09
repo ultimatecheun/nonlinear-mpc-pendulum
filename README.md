@@ -31,6 +31,12 @@ MATLAB with the **Optimization Toolbox**.
 main    % runs the NMPC loop and plots state & control trajectories
 ```
 
+## Results
+
+![Optimal states and control signal](plot.jpg)
+
+The plot shows the state trajectories (x₁, x₂) and the control torque (u) over the 2 s horizon, with the MPC solution (red) against a direct-shooting reference (blue). The MPC control saturates at the ±50 Nm limit early on, then settles as the pendulum approaches the target state (x₁ = 4).
+
 ## Background
 
 This implementation supports my broader research on **dynamic programming and model predictive control** — see the companion repo **dp-control-codesign**.
